@@ -1,0 +1,7 @@
+*.light: precomputed indirect light of MVSim demo worlds, for their <irradiance_volume> tag.
+Generated with mvsim-bake-light from the world files at https://github.com/MRPT/mvsim:
+ - demo_home_v1.light: mvsim-bake-light demo_home.world.xml --step 0.2 -o demo_home_v1.light
+ - demo_warehouse_v1.light: mvsim-bake-light demo_warehouse.world.xml --step 0.4 -o demo_warehouse_v1.light
+License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+
+MVSim keeps downloaded files by name: publish new versions as *_v2.light, etc.
